@@ -12,7 +12,7 @@
 # - Store your answer (one number) in the variable eff_bps
 #   (replace None with your code).
 #
-# Check your answer in the terminal:   pytest test_Q4.py
+# SAVE the file first (Ctrl+S), then check your answer in the terminal:   pytest test_Q4.py
 # (Hint: look back at Part 3 of the Lecture 5 class code. We did MSFT; you do AAPL.)
 
 import pandas as pd

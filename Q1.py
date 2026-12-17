@@ -7,7 +7,7 @@
 # - DlyRet is in decimals (0.01 = 1%), so multiply by 100 to get percent.
 # - Store your answer in the variable aapl_mean (replace None with your code).
 #
-# Check your answer in the terminal:   pytest test_Q1.py
+# SAVE the file first (Ctrl+S), then check your answer in the terminal:   pytest test_Q1.py
 # (Hint: look back at the Lecture 2 class code.)
 
 import pandas as pd

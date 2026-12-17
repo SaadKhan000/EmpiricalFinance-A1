@@ -1,0 +1,14 @@
+# data files: licensed, never in the public repo
+*.parquet
+*.csv
+*.xlsx
+*.sas7bdat
+*.zip
+
+# instructor solutions: never in the public repo
+_solutions/
+
+# Python / Jupyter clutter
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/

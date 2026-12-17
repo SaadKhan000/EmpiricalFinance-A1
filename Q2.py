@@ -9,7 +9,7 @@
 # - Store your answer in the variable all_means (replace None with your code).
 #   all_means should have one value per Ticker, e.g. all_means["AAPL"].
 #
-# Check your answer in the terminal:   pytest test_Q2.py
+# SAVE the file first (Ctrl+S), then check your answer in the terminal:   pytest test_Q2.py
 # (Hint: look back at Part 4 of the Lecture 2 class code.)
 
 import pandas as pd
